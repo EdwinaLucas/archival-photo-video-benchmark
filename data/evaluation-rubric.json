@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_title": "Archival Portrait Motion-Prompt Taxonomy and OpenAPI Evaluation Contract",
+  "license": "CC-BY-4.0",
+  "reference_workflow": "https://freeimagetovideo.ai/video/animate-old-photos",
+  "rubric_axes": [
+    {
+      "id": "identity_preservation",
+      "scale": "1-5",
+      "definition": "Facial landmarks, age markers, and eyewear geometry remain consistent with the archival source frame across all output frames."
+    },
+    {
+      "id": "temporal_coherence",
+      "scale": "1-5",
+      "definition": "Absence of high-frequency flicker, background warping, or sudden texture swimming during camera push-in or micro-expressions."
+    },
+    {
+      "id": "archival_patina_fidelity",
+      "scale": "1-5",
+      "definition": "Film grain, sepia/monochrome tonal curve, or Kodachrome color cast are preserved rather than replaced with synthetic HDR gloss."
+    },
+    {
+      "id": "artifact_suppression",
+      "scale": "1-5",
+      "definition": "Paper creases, scratches, and borders remain stable without morphing into phantom objects."
+    },
+    {
+      "id": "micro_expression_naturalness",
+      "scale": "1-5",
+      "definition": "Eye blinks, breathing cadence, and restrained smiles match realistic human biomechanics without exaggerated distortion."
+    },
+    {
+      "id": "audio_visual_alignment",
+      "scale": "1-5",
+      "definition": "Generated ambient soundscape matches the visual era, indoor/outdoor acoustic setting, and subtle physical motion."
+    }
+  ]
+}

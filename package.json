@@ -1,0 +1,12 @@
+{
+  "name": "archival-photo-video-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open reproducible benchmark, 24-case archival portrait motion taxonomy, and 6-axis evaluator for image-to-video generation.",
+  "scripts": {
+    "validate": "node scripts/validate-dataset.mjs",
+    "test": "node --test test/benchmark.test.mjs"
+  },
+  "license": "MIT"
+}
